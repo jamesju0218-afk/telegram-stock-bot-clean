@@ -1,0 +1,27 @@
+# API 키와 토큰 파일들 (GitHub에 업로드 안됨)
+.env
+config.py
+secrets.py
+tokens.txt
+
+# 봇 데이터 파일들
+stock_messages.json
+backup_*.json
+
+# Python 관련
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.venv/
+venv/
+
+# 로그 파일
+*.log
+
+# 시스템 파일
+.DS_Store
+Thumbs.db*.py.bak
+main_with_tokens.py
